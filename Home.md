@@ -6,7 +6,7 @@ The main purpose of this repository is to redesign a microwave oven with open so
 ## How it works
 The OS microwave works in principle exactly similar to the ones available in the market. A magnetron would be the core components used to create microwaves to heat the water content in food. Another interesting feature to explore is giving users to programme their own heating presets. The difference from existing microwaves would be in manufacturing, assembly, repairability and end-of-life processes. 
 ### Functional diagram
-![FAST diagram- OS microwave](microwave/OS microwave.png)
+![FAST diagram- OS microwave](https://github.com/goscommons/microwave/blob/master/OS%20microwave.png)
 
 ## Historical overview and evolution
 Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
@@ -15,6 +15,5 @@ Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor 
 [FAST diagram](http://www.valueanalysis.ca/fast.php)
 
 Put here a list of references and links you think it might be interesting
-
 
 
