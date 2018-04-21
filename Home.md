@@ -1,6 +1,6 @@
 Welcome to the Open-Design-Template wiki!
 # Open source microwave
-![Name of the machine](http://hdimages.org/wp-content/uploads/2017/03/placeholder-image1.gif)
+![Name of the machine](https://github.com/goscommons/microwave/blob/master/OS_microwave_home.png)
 ## Purpose
 The main purpose of this repository is to redesign a microwave oven with open source and platform approach while circumnavigating current granted (and closed) patents. Open source approach ensures the redesign will be easily repairable due to accessibility to knowledge, easy to create a local business due to accessibility to manufacturing blueprints. Platform approach would result in using the commonalities in manufacturing processes and reusing common parts from other household appliances.
 ## How it works
@@ -15,5 +15,4 @@ Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor 
 [FAST diagram](http://www.valueanalysis.ca/fast.php)
 
 Put here a list of references and links you think it might be interesting
-
 
