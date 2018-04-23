@@ -1,10 +1,19 @@
 Welcome to the Open-Design-Template wiki!
 # Open source microwave
 ![Name of the machine](https://github.com/goscommons/microwave/blob/master/OS_microwave_home.png)
-## Purpose
-The main purpose of this repository is to redesign a microwave oven with open source and platform approach while circumnavigating current granted (and closed) patents. Open source approach ensures the redesign will be easily repairable due to accessibility to knowledge, easy to create a local business due to accessibility to manufacturing blueprints. Platform approach would result in using the commonalities in manufacturing processes and reusing common parts from other household appliances.
+## Purpose of microwave ovens
+Microwave ovens are a common kitchen appliance and are popular for reheating previously cooked foods and cooking a variety of foods. They are also useful for rapid heating of otherwise slowly prepared foodstuffs, which can easily burn or turn lumpy when cooked in conventional pans, such as hot butter, fats, chocolate or porridge.
+
+<button><a href="https://en.wikipedia.org/wiki/Microwave_oven">read more...</a></button>
+
+reference: https://en.wikipedia.org/wiki/Microwave_oven
+
 ## How it works
-The OS microwave works in principle exactly similar to the ones available in the market. A magnetron would be the core components used to create microwaves to heat the water content in food. Another interesting feature to explore is giving users to programme their own heating presets. The difference from existing microwaves would be in manufacturing, assembly, repairability and end-of-life processes. 
+A microwave oven (also commonly referred to as a microwave) is an electric oven that heats and cooks food by exposing it to electromagnetic radiation in the microwave frequency range. This induces polar molecules in the food to rotate and produce thermal energy in a process known as dielectric heating. Microwave ovens heat foods quickly and efficiently because excitation is fairly uniform in the outer 25–38 mm (1–1.5 inches) of a homogeneous, high water content food item; food is more evenly heated throughout than generally occurs in other cooking techniques.
+
+reference: https://en.wikipedia.org/wiki/Microwave_oven
+
+<button><a href="https://en.wikipedia.org/wiki/Microwave_oven">read more...</a></button>
 ### Functional diagram
 ![FAST diagram- OS microwave](https://github.com/goscommons/microwave/blob/master/OS%20microwave.png)
 
@@ -15,4 +24,3 @@ Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor 
 [FAST diagram](http://www.valueanalysis.ca/fast.php)
 
 Put here a list of references and links you think it might be interesting
-
